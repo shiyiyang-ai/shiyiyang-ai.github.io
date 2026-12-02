@@ -246,9 +246,15 @@ body {
   border-bottom: 0;
 }
 
-.publication-item--journal {
-  display: block;
+.publication-list--journal {
+  list-style-type: disc;
+}
+
+.page__content .publication-item--journal {
+  display: list-item;
+  margin-bottom: 0;
   padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .publication-thumb {

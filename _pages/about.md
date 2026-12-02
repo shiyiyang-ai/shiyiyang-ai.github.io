@@ -31,6 +31,7 @@ Looking forward, I aim to develop trustworthy AI systems that can reliably opera
 
 <div class="news-panel">
   <ul class="news-list">
+    <li><strong>2026.12:</strong> 🎉 One paper accepted to Soil Biology &amp; Biochemistry!</li>
     <li><strong>2026.11:</strong> 🎉 One paper accepted to WSDM 2027!</li>
     <li><strong>2026.08:</strong> 🎉 One paper accepted to TIST!</li>
     <li><strong>2026.06:</strong> 🎉 Invited to serve as a Session Chair at ICDH 2026!</li>
@@ -85,7 +86,7 @@ Looking forward, I aim to develop trustworthy AI systems that can reliably opera
 **PC Member & Reviewer**
 
 - **Journals:** ACM Transactions on Information Systems (TOIS); IEEE Transactions on Knowledge and Data Engineering (TKDE); IEEE Transactions on Artificial Intelligence (TAI); ACM Transactions on Recommender Systems (TORS); IEEE Transactions on Sensor Networks (TOSN); IEEE Transactions on Big Data (TBD); ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP); Tsinghua Science and Technology; Scientific Reports; etc.
-- **Conferences:** KDD 2024-2027; WWW 2025-2026; NeurIPS 2026; SIGIR 2026; ICDH 2026; ACML 2025-2026; CIKM 2024; etc.
+- **Conferences:** KDD 2024-2027; WWW 2025-2027; NeurIPS 2026; SIGIR 2026; ICDH 2026; ACML 2025-2026; CIKM 2024; etc.
 
 ## Teaching Experience
 <a id="teaching"></a>
