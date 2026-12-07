@@ -12,7 +12,7 @@ permalink: /
   <p>My research focuses on trustworthy AI, with an emphasis on AI safety, security, robustness, and alignment in intelligent systems. In particular, I study recommender systems and LLM-based agents, including GUI agents and embodied agents. I am also interested in AI for Science, including interdisciplinary applications of machine learning in environmental science. My work has been published in top-tier venues including WWW, KDD, CIKM, WSDM and ICDM. I also serve as a reviewer and PC member for leading conferences and journals, including WWW, KDD, SIGIR, TOIS, and TKDE. I am always open to collaborations and discussions on trustworthy AI, recommender systems, and LLM-based agents.</p>
 </div>
 
-<p><span aria-hidden="true">📣</span> <strong>Research opportunities:</strong> Monash University’s master’s and honours students interested in <strong>Trustworthy LLM-Based Agents for Reliable Decision-Making</strong> are welcome to contact <a href="https://xinshu-li.github.io/">Dr. Xinshu Li</a>. I will be co-supervising this project.</p>
+<p><span aria-hidden="true">📣</span> <strong>Research opportunities:</strong> Master’s and honours students at Monash University interested in <strong>Trustworthy LLM-Based Agents for Reliable Decision-Making</strong> are welcome to contact <a href="https://xinshu-li.github.io/">Dr. Xinshu Li</a>. I will be co-supervising this project.</p>
 
 ## Research Interests
 
